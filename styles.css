@@ -318,9 +318,15 @@ header.section .container { position: relative; z-index: 2; }
 }
 
 /* SECCIÓN ATARDECER */
-.atardecer-bg { background-size: cover; background-position: center; background-attachment: fixed; }
-.content-light .title-serif { color: #ffffff; text-shadow: 0 2px 10px rgba(0,0,0,0.4); }
-.content-light .text-body { color: #f5f0eb; text-shadow: 0 1px 5px rgba(0,0,0,0.4); }
+.atardecer-bg { 
+    background-size: cover; 
+    background-position: center center; 
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-color: #1a1918; /* Fondo oscuro de seguridad */
+}
+.content-light .title-serif { color: #ffffff; text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
+.content-light .text-body { color: #f5f0eb; text-shadow: 0 1px 8px rgba(0,0,0,0.6); }
 
 /* SECCIÓN FINAL */
 .footer-section { background-color: #1a1918; color: #e6e1de; position: relative; }
@@ -401,6 +407,7 @@ header.section .container { position: relative; z-index: 2; }
     .section { padding: 60px 0; }
     .grid-item { height: 280px; }
     .dream-img { height: 300px; }
+    .atardecer-bg { background-attachment: scroll; }
     .img-profile { width: 220px; height: 160px; }
     .envelope-card { padding: 30px 45px; }
     .letter-paper { padding: 30px 35px; }
