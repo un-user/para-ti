@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gracias por todo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- REPRODUCTOR DE AUDIO OCULTO -->
+    <audio id="bg-audio" loop>
+        <source src="assets/img/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- SECCIÓN 1: BIENVENIDA -->
+    <header class="section text-center">
+        <!-- Contenedor de pétalos de rosa animados -->
+        <div class="petals-container">
+            <div class="petal p1"></div>
+            <div class="petal p2"></div>
+            <div class="petal p3"></div>
+            <div class="petal p4"></div>
+            <div class="petal p5"></div>
+            <div class="petal p6"></div>
+            <div class="petal p7"></div>
+        </div>
+
+        <div class="container">
+            <!-- Botón de música interactivo llamativo -->
+            <button id="audio-toggle-btn" class="music-btn">
+                <span class="btn-icon">▶</span> Escuchar música
+            </button>
+
+            <div class="profile-frame">
+                <img src="assets/img/nosotros-principal.jpeg" alt="Nosotros" class="img-profile">
+            </div>
+            <h1 class="title-serif">A veces, las conexiones más puras no necesitan tocarse para transformar el alma...</h1>
+            <p class="text-body max-width-m">Coincidir contigo a la distancia fue el destello más hermoso de mi vida. Este espacio es para recordar que estuvimos, que nos quisimos con el corazón entero y para desearte toda la felicidad del mundo en cada nuevo paso que des.</p>
+            <div class="scroll-indicator">↓ desliza despacio</div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 2: TU LUZ (FOTOS, VIDEOS Y ANIMACIÓN) -->
+    <section id="recuerdos" class="section bg-light">
+        <div class="container">
+            <h2 class="title-serif text-center">Gracias por tu tiempo y tu luz</h2>
+            <p class="text-body text-center max-width-l" style="margin-bottom: 40px;">
+                Quiero darte las gracias por cada noche compartida, por las risas que acortaban los kilómetros y por esos mensajes que me rescataban en los días grises. Gracias por enseñarme que el verdadero amor no se mide en metros, sino en la profundidad con la que se siente. Me quedo con la luz que me diste.
+            </p>
+            
+            <div class="media-grid">
+                <img src="assets/img/ella1.jpeg" alt="Ella 1" class="grid-item img-fit">
+                <img src="assets/img/ella2.jpeg" alt="Ella 2" class="grid-item img-fit">
+                
+                <video class="grid-item video-fit" autoplay loop muted playsinline>
+                    <source src="assets/img/video1.mp4" type="video/mp4">
+                </video>
+
+                <img src="assets/img/ella3.jpeg" alt="Ella 3" class="grid-item img-fit">
+                
+                <video class="grid-item video-fit" autoplay loop muted playsinline>
+                    <source src="assets/img/ella-animacion.mp4" type="video/mp4">
+                </video>
+
+                <video class="grid-item video-fit" autoplay loop muted playsinline>
+                    <source src="assets/img/video2.mp4" type="video/mp4">
+                </video>
+
+                <img src="assets/img/ella4.jpeg" alt="Ella 4" class="grid-item img-fit">
+                <img src="assets/img/ella5.jpeg" alt="Ella 5" class="grid-item img-fit">
+
+                <video class="grid-item video-fit" autoplay loop muted playsinline>
+                    <source src="assets/img/video3.mp4" type="video/mp4">
+                </video>
+                
+                <img src="assets/img/ella6.jpeg" alt="Ella 6" class="grid-item img-fit">
+                
+                <video class="grid-item video-fit" autoplay loop muted playsinline>
+                    <source src="assets/img/video4.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: EL RINCÓN DE LOS SUEÑOS (2 FOTOS) -->
+    <section class="section">
+        <div class="container text-center">
+            <h2 class="title-serif">El rincón de los sueños</h2>
+            <p class="text-body max-width-l" style="margin-bottom: 40px;">
+                Aquí guardo los sueños que construimos en la mente y el corazón. Esas almas que imaginamos y que por un tiempo fueron nuestro refugio más tierno. Aunque hoy nuestros caminos tomen rumbos diferentes, agradezco la pureza con la que nos permitimos soñar. Esos anhelos siempre tendrán un lugar sagrado en mi memoria.
+            </p>
+            
+            <div class="dream-gallery-two">
+                <img src="assets/img/hijo1.jpeg" alt="Hijo soñado 1" class="dream-img">
+                <img src="assets/img/hijo2.jpeg" alt="Hijo soñado 2" class="dream-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: LA CARTA FLOTANTE INTERACTIVA -->
+    <section class="section bg-light-soft text-center">
+        <div class="container">
+            <h2 class="title-serif">Hay palabras que merecen ser guardadas...</h2>
+            <p class="text-body max-width-m" style="margin-bottom: 40px;">Escribí algo para ti. Sin prisa, cuando te sientas lista, puedes abrirlo.</p>
+            
+            <div id="open-letter-trigger" class="envelope-container">
+                <div class="envelope-card">
+                    <span class="envelope-seal">✉</span>
+                    <p class="envelope-text">Para ti.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL OCULTO DE LA CARTA -->
+    <div id="letter-modal" class="modal-overlay">
+        <div class="modal-wrapper">
+            <button id="close-letter-btn" class="close-btn">✕ Cerrar carta</button>
+            <article class="letter-paper">
+                <p class="letter-date">Un día cualquiera, recordando nuestra historia</p>
+                <h3 class="title-serif" style="font-size: 2.5rem; text-align: left; margin-bottom: 30px;">Hola ojitos...</h3>
+                <div class="letter-content">
+                    <p>Te escribo estas líneas desde el lugar más sincero de mi corazón, no con nostalgia de lo que pudo ser, sino con una gratitud inmensa por todo lo que fue.</p>
+                    <p>Quererte a la distancia me enseñó que el amor real desafía cualquier coordenada geográfica. No hacían falta los abrazos físicos cuando tus palabras tenían el poder de abrigarme a kilómetros de aquí, ni hacían falta las miradas de frente cuando compartíamos el mismo cielo y las mismas ganas de vernos crecer.</p>
+                    <p>Haber compartido contigo el diseño de tantos horizontes y haberle dado forma a esos "hijos soñados" en nuestra imaginación, fue una de las etapas más puras y bonitas de mi vida. Me demostró la inmensidad de tu alma y la capacidad que tuvimos para construir un refugio seguro a través de las pantallas.</p>
+                    <p>Hoy nuestros caminos toman rumbos diferentes, y entiendo que parte de amarte bien es desearte una vida plena, libre y en paz. No me quedo con vacíos; me quedo con las risas nocturnas, con tu apoyo incondicional y con el orgullo de saber que fuimos valientes al amarnos sin importar la distancia.</p>
+                    <p>Te libero de cualquier peso y me libero contigo. Deseo de todo corazón que encuentres la tranquilidad que tu alma busca, que tus días se llenen de atardeceres hermosos y que nunca, por ningún motivo, olvides lo increíblemente valiosa que eres.</p>
+                    <p>Gracias por haber cruzado tu vida con la mía.</p>
+                </div>
+                <p class="letter-signature">Con todo mi cariño y respeto siempre,</p>
+                <p class="letter-sender">El hombre que te amará de por vida.</p>
+            </article>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 5: SU ATARDECER -->
+    <section class="section atardecer-bg" style="background-image: linear-gradient(rgba(255, 255, 255, 0.3), rgba(0, 0, 0, 0.75)), url('assets/img/atardecer.jpeg');">
+        <div class="container text-center content-light">
+            <h2 class="title-serif">Tu atardecer</h2>
+            <p class="text-body max-width-m">
+                Tú capturaste este atardecer, y hoy entiendo por qué te gustan tanto. Los atardeceres nos enseñan que las despedidas también pueden ser hermosas, llenas de color y de paz. Así veo nuestro final: como este horizonte tuyo, cálido y sereno. El sol se oculta para nuestra historia, pero deja el cielo pintado de gratitud.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 6: DESEOS FINALES Y RAMO DE ROSAS -->
+    <footer class="section footer-section text-center">
+        <div class="container">
+            <h2 class="title-serif">Encuentra tu paz</h2>
+            <p class="text-body max-width-m" style="margin-bottom: 40px;">
+                Mi último y más grande deseo para ti es que seas feliz. Que encuentres la paz que tanto busca tu alma, la tranquilidad en tus días y la certeza de que mereces todo lo bonito de este mundo. Sana, vuela alto, persigue tus pasiones y nunca olvides lo fuerte y valiosa que eres. Que la vida te llene de luz.
+            </p>
+            <p class="farewell-signature">Con amor y gratitud, te deseo el viaje más hermoso hacia tu propia felicidad.</p>
+            
+            <!-- Aquí va el ramo de rosas -->
+            <div class="bouquet-container">
+                <img src="assets/img/ramo.png" alt="Ramo de rosas rojas" class="bouquet-img">
+            </div>
+
+            <span class="adios">Adiós.</span>
+        </div>
+    </footer>
+
+    <!-- LOGICA JAVASCRIPT: CONTROL DE AUDIO Y APERTURA DE CARTA -->
+    <script>
+        const audio = document.getElementById('bg-audio');
+        const btnAudio = document.getElementById('audio-toggle-btn');
+
+        btnAudio.addEventListener('click', function() {
+            if (audio.paused) {
+                audio.play();
+                btnAudio.classList.add('playing');
+                btnAudio.innerHTML = '<span class="btn-icon">⏸</span> Pausar canción';
+            } else {
+                audio.pause();
+                btnAudio.classList.remove('playing');
+                btnAudio.innerHTML = '<span class="btn-icon">▶</span> Escuchar música';
+            }
+        });
+
+        const modal = document.getElementById('letter-modal');
+        const trigger = document.getElementById('open-letter-trigger');
+        const closeBtn = document.getElementById('close-letter-btn');
+
+        trigger.addEventListener('click', function() {
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        closeBtn.addEventListener('click', function() {
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+    </script>
+
+</body>
+</html>
